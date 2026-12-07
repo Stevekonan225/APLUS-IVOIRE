@@ -11,7 +11,8 @@
         }
       ],
       "images": {
-        "thumbnail": "https://i.ytimg.com/vi/-Chqh7G1i1M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCajDEYelIYbK-Ct1iqsXC6t99krA"
+        "thumbnail": "https://i.ytimg.com/vi/-Chqh7G1i1M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCajDEYelIYbK-Ct1iqsXC6t99krA",
+        "poster": "https://i.ytimg.com/vi/-Chqh7G1i1M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCajDEYelIYbK-Ct1iqsXC6t99krA"
       },
       "runtime": 560
     },
