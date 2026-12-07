@@ -1,0 +1,130 @@
+{
+  "id": "com.aplusivoire.tv",
+  "name": "A+ Ivoire TV",
+  "specVersion": 2,
+  "version": "1.0.0",
+  "description": "Catalogue des vidéos et émissions officielles de A+ Ivoire. Journaux télévisés, divertissement, séries et reportages.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "video"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "regions": [
+    "CI"
+  ],
+  "catalogs": [
+    {
+      "id": "journal",
+      "name": "Journal quotidien",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "cdjinzin",
+      "name": "C'DJINZIN",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "dimanche-garba",
+      "name": "DIMANCHE GARBA",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "confidences",
+      "name": "CONFIDENCES",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "viens-chez-moi",
+      "name": "VIENS CHEZ MOI",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "baabel",
+      "name": "BAABEL",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "tuumaal",
+      "name": "TUUMAAL",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    },
+    {
+      "id": "on-se-dit-les-gbe",
+      "name": "ON SE DIT LES GBÊ",
+      "type": "video",
+      "options": {
+        "shape": "landscape",
+        "displayName": true
+      }
+    }
+  ],
+  "dashboard": [
+    {
+      "name": "📰 JOURNAL QUOTIDIEN",
+      "catalog": "journal"
+    },
+    {
+      "name": "C'DJINZIN",
+      "catalog": "cdjinzin"
+    },
+    {
+      "name": "DIMANCHE GARBA",
+      "catalog": "dimanche-garba"
+    },
+    {
+      "name": "CONFIDENCES",
+      "catalog": "confidences"
+    },
+    {
+      "name": "VIENS CHEZ MOI",
+      "catalog": "viens-chez-moi"
+    },
+    {
+      "name": "BAABEL",
+      "catalog": "baabel"
+    },
+    {
+      "name": "TUUMAAL",
+      "catalog": "tuumaal"
+    },
+    {
+      "name": "ON SE DIT LES GBÊ",
+      "catalog": "on-se-dit-les-gbe"
+    }
+  ],
+  "cache": {
+    "catalog": 3600
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "id": "bbClCZ6G8sQ",
+      "name": "VIENS CHEZ MOI ép. 3 : ABIDJAN la capitale économique avec plusieurs COMÉDIENS de renom en portrait",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=bbClCZ6G8sQ",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/bbClCZ6G8sQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsgtC8IxhXftmVuQwWvs2A6GcC4A"
+      },
+      "runtime": 3204
+    },
+    {
+      "id": "a2CeW5h9AB8",
+      "name": "VIENS CHEZ MOI épisode 14 : La ville de KORO avec l'artiste GEORGES MOMBOYE",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=a2CeW5h9AB8",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/a2CeW5h9AB8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZ4DCZG6ee4wtKuRqRsAh5oNIuUw"
+      },
+      "runtime": 3176
+    },
+    {
+      "id": "GEXJGGzN_ko",
+      "name": "VIENS CHEZ MOI épisode 12 : La ville de KOUN-FAO avec en portrait, l'artiste ANTOINETTE KONAN",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=GEXJGGzN_ko",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/GEXJGGzN_ko/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD56uG71jspNPeohvlRuw5Qt96bFQ"
+      },
+      "runtime": 3169
+    },
+    {
+      "id": "KaqYQNpYfME",
+      "name": "VIENS CHEZ MOI épisode 11 à FERKESSÉDOUGOU (FERKÉ) avec le cinéaste GUY KALOU en portrait.",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=KaqYQNpYfME",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/KaqYQNpYfME/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCky5SLyWXPVzVfsmqDX5tvP2LWiw"
+      },
+      "runtime": 3127
+    },
+    {
+      "id": "b5ui_fp1S-M",
+      "name": "VIENS CHEZ MOI épisode 7 : La ville d'ABENGOUROU avec en portrait, M. FELIX ALAIN TAHI",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=b5ui_fp1S-M",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/b5ui_fp1S-M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJBBT1VaxptCbLjQK5XD1JC_1dZw"
+      },
+      "runtime": 3173
+    },
+    {
+      "id": "uwt-k9muxCE",
+      "name": "VIENS CHEZ MOI épisode 1 : La ville d'ADZOPÉ et DJ WILLIS en portrait",
+      "type": "video",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=uwt-k9muxCE",
+          "name": "YouTube"
+        }
+      ],
+      "images": {
+        "thumbnail": "https://i.ytimg.com/vi/uwt-k9muxCE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDp9LwU8SQbR6mgP1x7WjOTG04SWQ"
+      },
+      "runtime": 3178
+    }
+  ],
+  "nextCursor": null,
+  "directory": {
+    "name": "VIENS CHEZ MOI",
+    "description": "Vidéos de l'émission VIENS CHEZ MOI sur A+ Ivoire."
+  }
+}
